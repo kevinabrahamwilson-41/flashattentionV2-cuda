@@ -562,9 +562,7 @@ Recommended environment:
 
 ```bash
 nvcc -O3 -std=c++20 -arch=sm_89 flashattention.cu -o flashattention
-nvcc -O3 -std=c++20 -arch=sm_89 stress_test_flashattention.cu flashattention.cu -o stress_test_flashattention
 ./flashattention
-./stress_test_flashattention
 ```
 For a different GPU architecture, change the `-arch` value accordingly.
 
